@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Edburg, Дніпро: ресторан на вогні, міні-готель, SPA і басейн</title>
+<meta name="description" content="Мʼясо на відкритому вогні, лазні на дровах, басейн і міні-готель на сім номерів у Дніпрі, вул. Старочумацька, 22. Заявка на стіл, банкет, лазню чи номер.">
+<!-- Концепція: не індексувати. На робочому сайті цей рядок прибрати і додати canonical. -->
+<meta name="robots" content="noindex, nofollow">
+<!-- <link rel="canonical" href="https://www.edburg.com.ua/"> -->
+<meta name="theme-color" content="#1b1714">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="uk_UA">
+<meta property="og:site_name" content="Edburg">
+<meta property="og:title" content="Edburg, Дніпро: ресторан на вогні, міні-готель, SPA і басейн">
+<meta property="og:description" content="Мʼясо на відкритому вогні, лазні на дровах, басейн і міні-готель. Заявка на стіл, банкет, лазню чи номер онлайн.">
+<meta property="og:image" content="https://static.wixstatic.com/media/a6877c_21a913579d1d4b55959b30ae81c2dba8~mv2.png/v1/fill/w_1200,h_630,al_c,q_85/a6877c_21a913579d1d4b55959b30ae81c2dba8~mv2.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<!-- Структуровані дані: лише факти з чинного сайту edburg.com.ua (20.10.2026). Координати, години роботи й ціни додати після підтвердження клієнтом. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Restaurant",
+      "@id": "https://www.edburg.com.ua/#restaurant",
+      "name": "Ресторан Edburg",
+      "url": "https://www.edburg.com.ua/",
+      "telephone": "+380670007770",
+      "email": "edburg.marketing@gmail.com",
+      "servesCuisine": "Мʼясні страви на відкритому вогні",
+      "acceptsReservations": true,
+      "address": {"@id": "https://www.edburg.com.ua/#address"}
+    },
+    {
+      "@type": "Hotel",
+      "@id": "https://www.edburg.com.ua/#hotel",
+      "name": "Міні-готель Edburg",
+      "url": "https://www.edburg.com.ua/",
+      "telephone": "+380500777700",
+      "numberOfRooms": 7,
+      "address": {"@id": "https://www.edburg.com.ua/#address"}
+    },
+    {
+      "@type": "DaySpa",
+      "@id": "https://www.edburg.com.ua/#spa",
+      "name": "SPA Edburg",
+      "url": "https://www.edburg.com.ua/",
+      "telephone": "+380660777700",
+      "amenityFeature": [
+        {"@type": "LocationFeatureSpecification", "name": "Лазні на дровах", "value": true},
+        {"@type": "LocationFeatureSpecification", "name": "Басейн з підігрівом просто неба", "value": true}
+      ],
+      "address": {"@id": "https://www.edburg.com.ua/#address"}
+    },
+    {
+      "@type": "PostalAddress",
+      "@id": "https://www.edburg.com.ua/#address",
+      "streetAddress": "вул. Старочумацька, 22",
+      "addressLocality": "Дніпро",
+      "addressCountry": "UA"
+    }
+  ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya+SC:wght@500;700&family=Commissioner:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --coal:#1b1714;       /* кований метал, дим */
+  --coal-2:#26201b;
+  --ember:#d2692a;      /* відкритий вогонь */
+  --ember-soft:#f0b083;
+  --parch:#f3ece1;      /* пергамент */
+  --stone:#e3d9ca;
+  --ink:#201a16;
+  --muted:#6d6158;
+  --line:#d4c7b5;
+  --radius-s:4px;
+  --radius-l:12px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:var(--parch);color:var(--ink);font:400 17px/1.6 "Commissioner",system-ui,sans-serif}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--ember);outline-offset:3px}
+h1,h2,h3{font-family:"Alegreya SC",Georgia,serif;font-weight:500;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(2.2rem,4.4vw,3.7rem)}
+h2{font-size:clamp(1.9rem,3.4vw,2.8rem)}
+h3{font-size:1.45rem}
+p{margin:0 0 1em;max-width:62ch}
+.wrap{width:min(1200px,100% - 32px);margin-inline:auto}
+
+.concept-note{background:#fff7d6;color:#3b3214;font-size:.86rem;padding:8px 16px;text-align:center;border-bottom:1px solid #e8d98f}
+
+header{background:var(--coal);color:#fff}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:14px 0}
+.mark{font-family:"Alegreya SC",serif;font-size:2rem;font-weight:700;letter-spacing:.06em;color:var(--ember-soft);text-decoration:none;display:flex;align-items:baseline;gap:12px}
+.mark small{font-family:"Commissioner";font-weight:400;font-size:.8rem;letter-spacing:0;color:#bfb2a6}
+nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0;font-size:.95rem}
+nav a{text-decoration:none;color:#e6ddd3}
+nav a:hover{color:var(--ember-soft)}
+.head-tel{font-weight:600;color:var(--ember-soft);text-decoration:none;white-space:nowrap}
+
+/* Hero */
+.hero{background:var(--coal);color:#fff;padding:0 0 56px}
+.hero-grid{display:grid;grid-template-columns:7fr 5fr;align-items:stretch}
+.photo{position:relative;overflow:hidden;background:
+  radial-gradient(120% 90% at 30% 100%,rgba(210,105,42,.55),rgba(210,105,42,0) 60%),
+  linear-gradient(160deg,#3a2c22,#16120f)}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero .photo img{object-position:30% 50%}
+.hero .photo::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(20,14,10,.9) 0%,rgba(20,14,10,.6) 50%,rgba(20,14,10,.25) 80%,rgba(20,14,10,.1) 100%)}
+.hero .photo h1,.hero .photo p.sub{z-index:1}
+.photo .ph{position:absolute;top:16px;left:16px;font-size:.78rem;color:#d9cbbd;background:rgba(0,0,0,.35);padding:4px 10px;border-radius:99px}
+.hero .photo{min-height:560px;border-radius:var(--radius-l) 0 0 var(--radius-l)}
+.hero .photo h1{position:absolute;left:36px;right:36px;bottom:70px;text-shadow:0 2px 18px rgba(0,0,0,.45)}
+.hero .photo p.sub{position:absolute;left:36px;right:36px;bottom:16px;margin:0;color:#e6ddd3;font-size:1rem}
+.planner{background:var(--coal-2);border-radius:0 var(--radius-l) var(--radius-l) 0;padding:30px 30px 26px;display:flex;flex-direction:column}
+.planner h2{font-size:1.8rem;margin-bottom:16px;color:var(--ember-soft)}
+.tabs{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:16px}
+.tab{appearance:none;border:1px solid #57483c;background:transparent;color:#efe6dc;font:500 .96rem "Commissioner";padding:10px 12px;border-radius:var(--radius-s);cursor:pointer;text-align:left}
+.tab[aria-selected=true]{background:var(--ember);border-color:var(--ember);color:#1b1714}
+.tab:last-child{grid-column:1/-1}
+.planner p.desc{color:#d8cdc2;font-size:.95rem;margin-bottom:6px;min-height:3em}
+.route{font-size:.84rem;color:#bfb2a6;margin:0 0 14px}
+.route b{color:var(--ember-soft);font-weight:600}
+form.req{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:auto}
+form.req label{display:flex;flex-direction:column;font-size:.8rem;color:#bfb2a6;gap:4px}
+form.req input{font:inherit;font-size:1rem;padding:10px 12px;border-radius:var(--radius-s);border:1px solid #57483c;background:#14100d;color:#fff;width:100%}
+form.req .full{grid-column:1/-1}
+.btn{display:inline-block;font:600 1rem "Commissioner";padding:13px 22px;border-radius:var(--radius-s);border:0;cursor:pointer;text-decoration:none;text-align:center}
+.btn-ember{background:var(--ember);color:#1b1714}
+.btn-ember:hover{background:#e07c3f}
+.btn-line{background:transparent;border:1px solid var(--ink);color:var(--ink)}
+.done{grid-column:1/-1;background:#14100d;border:1px dashed var(--ember);padding:12px;border-radius:var(--radius-s);font-size:.92rem;display:none}
+
+section{padding:88px 0}
+.intro{display:grid;grid-template-columns:5fr 7fr;gap:56px;align-items:end;margin-bottom:40px}
+.intro p{color:var(--muted)}
+
+/* Чотири напрями */
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius-l);overflow:hidden;display:flex;flex-direction:column}
+.card .photo{height:200px}
+.card .in{padding:22px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card p{color:var(--muted);font-size:.95rem;margin:0}
+.card .meta{font-size:.88rem;border-top:1px solid var(--line);padding-top:10px;margin-top:auto}
+.card .meta b{font-weight:600}
+.card a.btn{margin-top:10px;padding:10px 14px;font-size:.95rem}
+
+/* Меню */
+.menu{background:#fff}
+.menu-grid{display:grid;grid-template-columns:5fr 7fr;gap:48px;align-items:start}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.filters button{font:500 .92rem "Commissioner";padding:8px 14px;border:1px solid var(--line);background:var(--parch);border-radius:99px;cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--coal);color:#fff;border-color:var(--coal)}
+.dish{display:grid;grid-template-columns:1fr auto;gap:4px 18px;padding:14px 0;border-bottom:1px solid var(--line)}
+.dish h3{font-size:1.2rem}
+.dish .p{font-family:"Alegreya SC";font-size:1.2rem;color:var(--muted)}
+.dish small{grid-column:1/-1;color:var(--muted);font-size:.88rem}
+.note{font-size:.85rem;color:var(--muted);background:var(--parch);border-left:3px solid var(--ember);padding:10px 14px;margin-top:18px}
+
+/* Як це працює */
+.flow{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;counter-reset:s;align-items:start}
+.step{background:var(--stone);border-radius:var(--radius-l);padding:24px}
+.step::before{counter-increment:s;content:counter(s);font-family:"Alegreya SC";font-size:2.4rem;color:var(--ember);display:block;line-height:1;margin-bottom:10px}
+.step p{margin:0;color:#5f544c;font-size:.95rem}
+.tg{margin-top:12px;background:#fff;border-radius:10px;padding:12px 14px;font-size:.86rem;line-height:1.45;box-shadow:0 1px 0 var(--line);font-family:ui-monospace,Menlo,monospace;color:#2b2622}
+
+.contacts{background:var(--coal);color:#fff}
+.contacts .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.contacts h2{color:var(--ember-soft);margin-bottom:28px}
+.contacts .c span{display:block;color:#bfb2a6;font-size:.88rem}
+.contacts .c a{font-family:"Alegreya SC";font-size:1.7rem;text-decoration:none;color:#fff}
+.contacts p.addr{color:#d8cdc2;margin-top:28px}
+footer{background:#120f0c;color:#9e9186;font-size:.85rem;padding:28px 0}
+
+.mob-cta{display:none}
+
+@media (max-width:1000px){.cards{grid-template-columns:1fr 1fr}}
+@media (max-width:900px){
+  nav,.head-tel{display:none}
+  .hero-grid,.intro,.menu-grid,.flow,.contacts .grid{grid-template-columns:1fr}
+  .hero .photo{border-radius:var(--radius-l) var(--radius-l) 0 0;min-height:300px}
+  .hero .photo{min-height:420px}
+  .hero .photo h1{left:20px;right:20px;bottom:56px;font-size:1.7rem}
+  .hero .photo p.sub{left:20px;right:20px;bottom:14px;font-size:.92rem}
+  .mark small{display:none}
+  .planner{border-radius:0 0 var(--radius-l) var(--radius-l);padding:22px 18px}
+  .intro{gap:12px}
+  section{padding:64px 0}
+  .mob-cta{display:grid;grid-template-columns:1fr 1fr;gap:8px;transition:transform .25s;position:fixed;left:0;right:0;bottom:0;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(27,23,20,.97);z-index:10}
+  .mob-cta .btn{padding:12px 8px}
+  body{padding-bottom:80px}
+  .mob-cta.off{transform:translateY(110%)}
+}
+@media (max-width:560px){.cards{grid-template-columns:1fr}form.req{grid-template-columns:1fr}}
+</style>
+<style>.aur-concept{background:#111;color:#f3e7c9;font:13px/1.4 system-ui,sans-serif;text-align:center;padding:7px 12px;position:relative;z-index:1000}.aur-concept b{font-weight:600}@media(max-width:600px){.aur-concept .long{display:none}}</style>
+</head>
+<body>
+<div class="aur-concept"><b>Незалежний концепт Aurorine Studio, не офіційний сайт.</b><span class="long"> Не замовлення Edburg. Факти й фото з edburg.com.ua, 18.12.2026.</span></div>
+
+<div class="concept-note" role="note">
+  Незалежна концепція редизайну. Не замовлена й не схвалена комплексом Edburg. Форми нічого не надсилають. Факти й ціни взяті з чинного сайту edburg.com.ua станом на 22.10.2026; фото — з чинного сайту.
+</div>
+
+<header>
+  <div class="wrap bar">
+    <a class="mark" href="#top">Edburg <small>ресторан · міні-готель · SPA · басейн</small></a>
+    <nav aria-label="Розділи">
+      <ul>
+        <li><a href="#dirs">Що у нас є</a></li>
+        <li><a href="#menu">Ціни</a></li>
+        <li><a href="#how">Як забронювати</a></li>
+        <li><a href="#contacts">Контакти</a></li>
+      </ul>
+    </nav>
+    <a class="head-tel" href="tel:+380670007770">067 000 777 0</a>
+  </div>
+</header>
+
+<main id="top">
+<div class="hero">
+  <div class="wrap hero-grid">
+    <div class="photo">
+      <img src="https://static.wixstatic.com/media/a6877c_21a913579d1d4b55959b30ae81c2dba8~mv2.png/v1/fill/w_1600,h_1000,al_c,q_85/a6877c_21a913579d1d4b55959b30ae81c2dba8~mv2.jpg" alt="Банкетний зал Edburg: склепінчаста стеля, камін із вогнем, довгий стіл зі свічками" width="1600" height="1000" fetchpriority="high">
+      <h1>Мʼясо на відкритому вогні, лазні на дровах і басейн за 15&nbsp;хвилин від центру Дніпра</h1>
+      <p class="sub">Старочумацька, 22 · басейн з підігрівом</p>
+    </div>
+
+    <div class="planner" id="planner">
+      <h2>Що бронюємо?</h2>
+      <div class="tabs" role="tablist" aria-label="Що бронюємо">
+        <button class="tab" role="tab" aria-selected="true" data-k="table">Стіл у ресторані</button>
+        <button class="tab" role="tab" aria-selected="false" data-k="banquet">Банкет у залі</button>
+        <button class="tab" role="tab" aria-selected="false" data-k="spa">SPA і лазня</button>
+        <button class="tab" role="tab" aria-selected="false" data-k="room">Номер</button>
+        <button class="tab" role="tab" aria-selected="false" data-k="pool">Альтанка біля басейну</button>
+      </div>
+      <p class="desc" id="desc">Мʼясні страви на відкритому вогні в інтерʼєрі лицарських часів.</p>
+      <p class="route">Заявка одразу піде <b id="who">адміністратору ресторану</b> в Telegram.</p>
+      <form class="req" id="req">
+        <label><span id="dl">Дата</span><input type="date" required></label>
+        <label><span id="gl">Гостей</span><input type="number" min="1" value="4" required></label>
+        <label class="full">Телефон<input type="tel" placeholder="+380" required></label>
+        <button class="btn btn-ember full" type="submit" id="sb">Забронювати стіл</button>
+        <div class="done" id="done" role="status">Це демо: заявку нікуди не надіслано. На робочому сайті вона потрапить потрібному адміністратору в Telegram, а гість отримає підтвердження.</div>
+      </form>
+    </div>
+  </div>
+</div>
+
+<section id="dirs">
+  <div class="wrap">
+    <div class="intro">
+      <h2>Чотири причини приїхати</h2>
+      <p>У ресторану, готелю й SPA свої телефони й свої гості. На сайті все зібрано на одній сторінці, а з кожної картки можна залишити заявку, не шукаючи номер.</p>
+    </div>
+    <div class="cards">
+      <article class="card">
+        <div class="photo"><img src="https://static.wixstatic.com/media/611f03_3fc1ca7f697c4f22882792568afa267b~mv2.jpg/v1/fill/w_800,h_500,al_c,q_85/611f03_3fc1ca7f697c4f22882792568afa267b~mv2.jpg" alt="Асорті мʼяса на грилі на деревʼяній дошці" width="800" height="500" loading="lazy" decoding="async"></div>
+        <div class="in"><h3>Ресторан і бар</h3><p>Фірмові мʼясні страви на відкритому вогні. Інтерʼєр лицарських часів.</p>
+          <div class="meta">Кілька банкетних залів для свят</div>
+          <a class="btn btn-line" href="#planner" data-go="table">Забронювати</a></div>
+      </article>
+      <article class="card">
+        <div class="photo"><img src="https://static.wixstatic.com/media/611f03_d0b6124d13c942d0b2e86c902313fdae~mv2.jpg/v1/fill/w_800,h_500,al_c,q_85/611f03_d0b6124d13c942d0b2e86c902313fdae~mv2.jpg" alt="Номер міні-готелю Edburg зі свічками й каміном" width="800" height="500" loading="lazy" decoding="async"></div>
+        <div class="in"><h3>Міні-готель</h3><p>Сім номерів у тому ж стилі. Можна залишитися після банкету.</p>
+          <div class="meta"><b>від 1000 грн</b></div>
+          <a class="btn btn-line" href="#planner" data-go="room">Перевірити дату</a></div>
+      </article>
+      <article class="card">
+        <div class="photo"><img src="https://static.wixstatic.com/media/611f03_f5adf132a02d47cdb8a12c5b530e179d~mv2.jpg/v1/fill/w_800,h_500,al_c,q_85/611f03_f5adf132a02d47cdb8a12c5b530e179d~mv2.jpg" alt="Парна лазні Edburg із деревʼяними полицями" width="800" height="500" loading="lazy" decoding="async"></div>
+        <div class="in"><h3>SPA Edburg</h3><p>Лазні на дровах, SPA-чани й басейн просто неба. Закрита територія для вашої компанії.</p>
+          <div class="meta"><b>лазня від 4 200 грн</b> за 3 години</div>
+          <a class="btn btn-line" href="#planner" data-go="spa">Забронювати</a></div>
+      </article>
+      <article class="card">
+        <div class="photo"><img src="https://static.wixstatic.com/media/611f03_236120724231435a9d563816364b6871~mv2.jpg/v1/fill/w_800,h_500,al_c,q_85/611f03_236120724231435a9d563816364b6871~mv2.jpg" alt="Відкритий басейн Edburg із шезлонгами біля зрубових будиночків" width="800" height="500" loading="lazy" decoding="async"></div>
+        <div class="in"><h3>VIP-зона з басейном</h3><p>Зелена зона з басейном і альтанками. Підходить для відпочинку з дітьми.</p>
+          <div class="meta"><b>11:00–20:00</b></div>
+          <a class="btn btn-line" href="#planner" data-go="pool">Забронювати</a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="menu" class="menu">
+  <div class="wrap menu-grid">
+    <div>
+      <h2>Ціни й меню текстом</h2>
+      <p style="color:var(--muted);margin-top:14px">Гість бачить ціни з телефону ще до дзвінка, а Google знаходить сторінку за назвами послуг і страв.</p>
+      <p class="note">Ціни SPA нижче взяті з вашого сайту станом на 22.10.2026. Так само виглядатиме меню ресторану: страви, вага й ціна текстом, і адміністратор оновлює їх сам.</p>
+    </div>
+    <div>
+      <div class="filters" role="group" aria-label="Розділ">
+        <button type="button" aria-pressed="true" data-f="spa">SPA і лазні</button>
+        <button type="button" aria-pressed="false" data-f="food">Меню ресторану</button>
+        <button type="button" aria-pressed="false" data-f="banquet">Банкетне меню</button>
+      </div>
+      <div id="price-list" aria-live="polite">
+        <div class="dish"><h3>Лазня на 6 осіб</h3><span class="p">4 200 грн</span><small>3 години; кожна додаткова година 1 400 грн</small></div>
+        <div class="dish"><h3>Лазня на 10 осіб</h3><span class="p">7 000 грн</span><small>3 години; кожна додаткова година 2 300 грн</small></div>
+        <div class="dish"><h3>SPA-чан з гідромасажем на дровах</h3><span class="p">3 000 грн</span><small>3 години, лише разом з орендою лазні</small></div>
+        <div class="dish"><h3>Басейн з підігрівом</h3><span class="p">500 грн</span><small>з особи</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <div class="intro">
+      <h2>Як працює заявка</h2>
+      <p>Гостю не треба дзвонити в робочий час чи шукати Viber. Адміністратор отримує заявку там, де й так сидить.</p>
+    </div>
+    <div class="flow">
+      <div class="step"><h3>Гість обирає</h3><p>Стіл, банкет, лазню, номер чи альтанку, дату й кількість гостей. З телефону це займає хвилину.</p></div>
+      <div class="step"><h3>Заявка в Telegram</h3><p>Повідомлення приходить адміністратору саме того напряму, що й зараз відповідає на свій номер.</p>
+        <div class="tg">🔥 Нова заявка · SPA і лазня<br>Дата: 25.10, гостей: 6<br>Телефон: +380 …</div></div>
+      <div class="step"><h3>Дзвінок і підтвердження</h3><p>Адміністратор передзвонює й підтверджує. Усі заявки також лишаються на пошті.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="contacts" class="contacts">
+  <div class="wrap">
+    <h2>Контакти</h2>
+    <div class="grid">
+      <div class="c"><span>Ресторан</span><a href="tel:+380670007770">067 000 777 0</a></div>
+      <div class="c"><span>Готель</span><a href="tel:+380500777700">050 077 770 0</a></div>
+      <div class="c"><span>SPA-комплекс</span><a href="tel:+380660777700">066 077 770 0</a></div>
+    </div>
+    <p class="addr">Дніпро, вул. Старочумацька, 22 · <a href="mailto:edburg.marketing@gmail.com">edburg.marketing@gmail.com</a></p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">Демонстраційна концепція. Назви, телефони й факти належать Edburg і використані лише для ілюстрації можливого редизайну.</div>
+</footer>
+
+<div class="mob-cta off">
+  <a class="btn btn-ember" href="tel:+380670007770">Подзвонити</a>
+  <a class="btn" style="background:#fff;color:var(--coal)" href="#planner">Забронювати</a>
+</div>
+
+<script>
+const data={
+  table:{d:'Мʼясні страви на відкритому вогні в інтерʼєрі лицарських часів.',who:'адміністратору ресторану',dl:'Дата',gl:'Гостей',g:4,sb:'Забронювати стіл'},
+  banquet:{d:'Кілька банкетних залів для свят і фірмові мʼясні страви з відкритого вогню.',who:'адміністратору ресторану',dl:'Дата події',gl:'Гостей',g:30,sb:'Дізнатися, чи вільна дата'},
+  spa:{d:'Лазні на дровах, SPA-чани й басейн просто неба на закритій території.',who:'адміністратору SPA',dl:'Дата',gl:'Гостей',g:6,sb:'Забронювати SPA'},
+  room:{d:'Сім номерів у стилі лицарських часів, від 1000 грн.',who:'адміністратору готелю',dl:'Дата заїзду',gl:'Гостей',g:2,sb:'Перевірити наявність'},
+  pool:{d:'Зелена зона з басейном і альтанками, 11:00–20:00. Можна з дітьми.',who:'адміністратору',dl:'Дата',gl:'Гостей',g:8,sb:'Забронювати альтанку'}
+};
+const $=id=>document.getElementById(id);
+function pick(k){
+  document.querySelectorAll('.tab').forEach(x=>x.setAttribute('aria-selected',x.dataset.k===k));
+  const d=data[k];
+  $('desc').textContent=d.d;$('who').textContent=d.who;$('dl').textContent=d.dl;$('gl').textContent=d.gl;$('sb').textContent=d.sb;
+  document.querySelector('#req input[type=number]').value=d.g;
+  $('done').style.display='none';
+}
+document.querySelectorAll('.tab').forEach(t=>t.addEventListener('click',()=>pick(t.dataset.k)));
+document.querySelectorAll('[data-go]').forEach(a=>a.addEventListener('click',()=>pick(a.dataset.go)));
+$('req').addEventListener('submit',e=>{e.preventDefault();$('done').style.display='block';});
+// розділи цін: SPA з чинного сайту, решта чекає на меню від закладу
+const list=$('price-list'),spaRows=list.innerHTML;
+const later='<div class="dish"><h3>Тут буде ваше меню</h3><span class="p"></span><small>страви, вага й ціна текстом; адміністратор оновлює їх сам</small></div>';
+document.querySelectorAll('.filters button').forEach(b=>b.addEventListener('click',()=>{
+  document.querySelectorAll('.filters button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+  list.innerHTML=b.dataset.f==='spa'?spaRows:later;
+}));
+// мобільна панель зʼявляється, коли форма вже не на екрані
+const bar=document.querySelector('.mob-cta');
+new IntersectionObserver(([e])=>bar.classList.toggle('off',e.isIntersecting)).observe($('planner'));
+</script>
+</body>
+</html>
